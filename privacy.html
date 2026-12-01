@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Handy Voice Companion — Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,500;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f8f7f4;
+            --text: #1a1a1a;
+            --muted: #6b6b6b;
+            --accent: #7a4eb8;
+            --accent-soft: #efe7fa;
+            --card-bg: #ffffff;
+            --border: #e4e2dd;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; min-height: 100vh; display: flex; flex-direction: column; }
+
+        .container { max-width: 680px; margin: 0 auto; padding: 0 24px; width: 100%; }
+
+        header { padding: 48px 0 0; text-align: center; }
+
+        .app-icon { width: 80px; height: 80px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; }
+
+        h1 { font-family: 'Instrument Serif', serif; font-size: 2.4rem; font-weight: 400; letter-spacing: -0.02em; margin-bottom: 6px; }
+
+        .subtitle { color: var(--muted); font-size: 1.05rem; font-weight: 300; }
+
+        nav { display: flex; gap: 24px; justify-content: center; padding: 32px 0; font-size: 0.9rem; }
+
+        nav a { color: var(--muted); text-decoration: none; padding-bottom: 2px; border-bottom: 1px solid transparent; transition: all 0.2s; }
+
+        nav a:hover, nav a.active { color: var(--text); border-bottom-color: var(--text); }
+
+        main { flex: 1; padding-bottom: 80px; }
+
+        .section { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 32px; margin-bottom: 20px; }
+
+        .section h2 { font-family: 'Instrument Serif', serif; font-size: 1.5rem; font-weight: 400; margin-bottom: 12px; }
+
+        .section h3 { font-size: 1rem; font-weight: 500; margin-top: 20px; margin-bottom: 8px; }
+
+        .section h3:first-of-type { margin-top: 0; }
+
+        .section p { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; }
+
+        .section p:last-child { margin-bottom: 0; }
+
+        .section ul { color: var(--muted); font-size: 0.95rem; margin-bottom: 12px; padding-left: 20px; }
+
+        .section ul li { margin-bottom: 6px; }
+
+        .effective-date { color: var(--muted); font-size: 0.85rem; font-style: italic; margin-bottom: 16px; }
+
+        footer { text-align: center; padding: 32px 0; color: var(--muted); font-size: 0.8rem; border-top: 1px solid var(--border); }
+
+        footer a { color: var(--muted); text-decoration: none; }
+
+        footer a:hover { color: var(--text); }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .section { padding: 24px; }
+            header { padding: 32px 0 0; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="app-icon">
+                <img src="app-icon.png" alt="Handy Voice Companion" style="width: 80px; height: 80px; border-radius: 18px;">
+            </div>
+            <h1>Handy Voice Companion</h1>
+            <p class="subtitle">Privacy Policy</p>
+        </div>
+    </header>
+
+    <nav class="container">
+        <a href="index.html">Support</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="section">
+                <p class="effective-date">Effective date: 26 September 2026</p>
+
+                <h3>Overview</h3>
+                <p>Handy Voice Companion ("the App") is a native iPhone client for the OpenAI Realtime API. <strong>We do not operate an App backend.</strong> Live AI requests go directly from your iPhone to OpenAI under your own OpenAI account. Optional custom HTTPS and MCP tools connect to servers you choose. Explore Demo Mode uses local sample data and makes no network requests.</p>
+
+                <h3>Data we collect</h3>
+                <p>We do <strong>not</strong> collect App usage data on our servers. We do not operate a backend or cloud service for the App, and we do not run analytics, telemetry, crash reporting, or advertising. If you choose to email support, report a response, or open a GitHub issue, we receive what you send and use it to respond and investigate the issue.</p>
+
+                <h3>Data stored on your device</h3>
+                <p>To do its job, the App stores the following <strong>on your iPhone</strong>:</p>
+                <ul>
+                    <li><strong>OpenAI API key</strong> — kept in the iOS Keychain and sent to OpenAI to authenticate your requests.</li>
+                    <li><strong>Settings, tool approval rules, durable memory, recent-session hand-off summary</strong> — kept in <code>UserDefaults</code> and the App Group container. Memory and the hand-off summary are also sent to OpenAI as context for future live sessions.</li>
+                    <li><strong>Delegated task list</strong> — the list of background research tasks, their identifiers, and their delivery state.</li>
+                    <li><strong>Activity log</strong> — off by default. If you switch on Settings → Diagnostics → Record activity log, the App keeps a local record of tool names, statuses, and timings so you can send it to support. It records no message content and no API keys, is stored with complete file protection, and you can clear it at any time.</li>
+                </ul>
+
+                <h3>Data sent to OpenAI</h3>
+                <p>When you run a Realtime session, your microphone audio is streamed to OpenAI so the assistant can hear and respond. Text you type, photos you attach, extracted text from documents, and the results of tools the assistant uses can also be sent to OpenAI as conversation context. Web search, delegated research, image and document creation, and end-of-session summaries make separate requests to OpenAI when used. Audio is captured only while a live session is active. This traffic is governed by <a href="https://openai.com/policies/privacy-policy/" style="color: var(--accent);">OpenAI's privacy policy and data-usage terms</a>.</p>
+                <p>You bring your own API key. The data leaves your device under your account and is not routed through any infrastructure we control.</p>
+
+                <h3>Conversation history in your iCloud</h3>
+                <p>Finished conversations, the delegated tasks that ran, and their files are saved to <strong>your own iCloud Drive</strong>, in the App's private container — the same one the Handy Transcriber integration uses. This lets a conversation survive the device and appear on your other devices.</p>
+                <ul>
+                    <li>It is your iCloud account, under Apple's terms. Nothing is copied to us, and we have no way to read it.</li>
+                    <li>How long it is kept is yours to set in Settings → History (one year by default, or indefinitely). Anything older is deleted automatically.</li>
+                    <li>Delete a single conversation from Settings → History, or all of it with <em>Forget Everything</em>. Turning off iCloud Drive for the App stops the archiving.</li>
+                </ul>
+
+                <h3>Attachments and generated files</h3>
+                <p>In the chat you can attach photos and documents, and you can ask the assistant to create an image or a document.</p>
+                <ul>
+                    <li><strong>Photos you attach</strong> are resized on your device and sent to OpenAI as part of that message. Re-encoding removes the photo's embedded metadata, so location data recorded by your camera is not transmitted.</li>
+                    <li><strong>Documents you attach</strong> are read on your device and their <em>text</em> is sent as part of the message. The file itself is never uploaded. A file the App cannot read as text (a scanned PDF, for example) is refused rather than sent.</li>
+                    <li><strong>Files the assistant creates</strong> are generated through your own OpenAI account and stored on your device.</li>
+                    <li>Attachments and generated files are kept in the App's protected storage and may be copied into your iCloud conversation history. <em>Forget Everything</em> deletes the App's local and iCloud copies.</li>
+                </ul>
+                <p>The App does not read your photo library. Photos reach it only through Apple's system picker, one file at a time, for the items you pick.</p>
+
+                <h3>Servers you connect yourself</h3>
+                <p>The App can call two kinds of server that you configure yourself: <strong>custom HTTP tools</strong> and <strong>MCP servers</strong> (Model Context Protocol). Both are off until you add them, and both are addressed by a URL you supply.</p>
+                <ul>
+                    <li>When the assistant calls one of these tools, the arguments it generated for that call — which may quote what you said — are sent to that server. Its response is sent back to OpenAI as part of the conversation. Nothing is sent to a configured server unless its tool is called.</li>
+                    <li>Write actions ask for your approval by default. Read-only tools may run without a prompt, in line with the App's approval policy. You can change these rules in Settings → Tool Approvals.</li>
+                    <li>Credentials for these servers — a token you paste, or the tokens obtained when you sign in to an MCP server through its own OAuth page — are stored in the iOS Keychain on your device and are sent only to the server they belong to. Signing in happens in a system browser sheet; the App never sees your password.</li>
+                    <li>These servers are operated by whoever you point the App at, under their own privacy terms, not ours. Remove a server in Settings → Tools → MCP Servers to delete its cached tool list and its stored credentials.</li>
+                </ul>
+
+
+                <h3>Permissions we request</h3>
+                <ul>
+                    <li><strong>Microphone</strong> — required to capture your voice for the Realtime session.</li>
+                    <li><strong>Calendar</strong> — required if you ask the assistant to read or create calendar events.</li>
+                    <li><strong>Reminders</strong> — required if you ask the assistant to read, create, or complete reminders.</li>
+                    <li><strong>Notifications</strong> — used to deliver results from delegated background research tasks.</li>
+                    <li><strong>iCloud Documents</strong> — used for conversation history and the optional Handy Transcriber integration. These files are stored in your own iCloud Drive container.</li>
+                </ul>
+                <p>You can revoke any of these in iOS Settings → Privacy.</p>
+
+                <h3>Handy Transcriber integration</h3>
+                <p>If you also use Handy Transcriber on the Mac, the App can read your past meeting transcripts and any notes kept with them through a shared iCloud Drive container that you own. When the assistant uses one of those meeting tools, the selected information is sent to OpenAI as context for its reply.</p>
+
+                <h3>Explore Demo Mode</h3>
+                <p>The optional demo uses bundled fictional examples. It does not use your microphone, API key, accounts, Calendar, Reminders, iCloud data, or network connection, and it does not write personal data.</p>
+
+                <h3>Data retention and deletion</h3>
+                <p><strong>On your device and in iCloud.</strong> Use Settings → Memory → <em>Forget Everything</em> to remove the App's local data and its iCloud conversation history, including the stored API key, durable memory, delegated tasks, attachments, activity log, and pending notifications. (<em>Reset All Settings</em> restores preferences only and keeps your key and memory.) Deleting the App removes its local data but may leave its iCloud files; delete those through the App before uninstalling if you want them removed. iOS privacy permissions must be revoked separately in iOS Settings → Privacy.</p>
+                <p><strong>On OpenAI's side.</strong> Requests are associated with your OpenAI API account. OpenAI says its default abuse-monitoring logs may contain prompts and responses and are normally kept for up to 30 days, subject to its stated exceptions. The Responses API may also retain application state, including results of delegated tasks, according to the settings and endpoint you use. Your account's data controls may differ. See <a href="https://developers.openai.com/api/docs/guides/your-data" style="color: var(--accent);">OpenAI's API data controls</a>. Handy Voice Companion cannot delete data held by OpenAI.</p>
+                <p><strong>Support messages.</strong> If you want us to delete an email or report you sent to support, contact <a href="mailto:thorsursus@icloud.com" style="color: var(--accent);">thorsursus@icloud.com</a>. GitHub issues are subject to GitHub's controls and policies.</p>
+
+                <h3>Reporting a response</h3>
+                <p>Replies are generated by OpenAI's models and can be wrong or inappropriate. To flag one, open the transcript screen in the App, press and hold the response, and choose <em>Report a Concern</em> — that composes an email to <a href="mailto:thorsursus@icloud.com" style="color: var(--accent);">thorsursus@icloud.com</a> containing the response you selected. Nothing is sent until you send the mail, and reports are used only to investigate the App's behaviour.</p>
+
+                <h3>Analytics and tracking</h3>
+                <p>The App contains <strong>no</strong> analytics, telemetry, crash reporting, advertising identifiers, or third-party tracking SDKs of any kind.</p>
+
+                <h3>Children's privacy</h3>
+                <p>The App is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+                <h3>Changes to this policy</h3>
+                <p>If we update this privacy policy, the changes will be posted on this page with a revised effective date.</p>
+
+                <h3>Contact</h3>
+                <p>If you have any questions about this privacy policy, please contact us at <a href="mailto:thorsursus@icloud.com" style="color: var(--accent);">thorsursus@icloud.com</a>.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Handy Voice Companion &middot; <a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
+        </div>
+    </footer>
+</body>
+</html>
